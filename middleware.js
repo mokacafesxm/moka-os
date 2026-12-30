@@ -13,6 +13,7 @@ const PUBLIC_HOSTS = new Set(["mokacafe.co", "www.mokacafe.co"]);
 // `grep -rn "fetch(" app/commander`) — not a guess.
 const ALLOWED_PATHS = [
   "/commander",
+  "/runclub", // landing page statique MÖKA Run Club (public/runclub/)
   "/api/admin-access",
   "/api/account/card",
   "/api/account/card/save",
@@ -39,6 +40,12 @@ function isAllowedPath(pathname) {
 export async function middleware(request) {
   const pathname = request.nextUrl.pathname;
   const hostname = (request.headers.get("host") || "").split(":")[0];
+
+  // MÖKA Run Club: static landing page in public/runclub/index.html,
+  // served at the clean URL /runclub on every host.
+  if (pathname === "/runclub" || pathname === "/runclub/") {
+    return NextResponse.rewrite(new URL("/runclub/index.html", request.url));
+  }
 
   // Internal domain (moka-os.vercel.app) and anything else (previews,
   // localhost during dev, etc.) stay fully unrestricted — EXCEPT the new
