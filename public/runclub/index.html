@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MÖKA Run Club</title>
+<meta name="claude:search" content="Page de réservation mobile d'un run club suivi d'un brunch : 5 km tous niveaux, t-shirt et brunch inclus, à prix fixe. On lit le programme heure par heure et on réserve via un bouton de paiement fixé en bas de l'écran. Page sombre et chaude, photos de coureurs, grandes lettres italiques, en français et en anglais.">
+<meta name="theme-color" content="#120e0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,900&family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#120e0b;--card:#1d1713;--line:rgba(245,239,230,.16);--ink:#f5efe6;--mut:rgba(245,239,230,.62);--pad:22px}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{background:#0a0807;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.5 Jost,-apple-system,system-ui,sans-serif;max-width:460px;margin:0 auto;min-height:100vh;overflow-x:clip;padding-bottom:calc(96px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}
+.wrap{padding-left:var(--pad);padding-right:var(--pad)}
+.lbl{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.big{font-family:Montserrat,Jost,sans-serif;font-style:italic;font-weight:900;line-height:.9;letter-spacing:-.01em}
+.h2{font-weight:700;text-transform:uppercase;font-size:24px;line-height:1.1;letter-spacing:.01em}
+section{padding:44px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{position:absolute;z-index:2;top:0;left:0;right:0;max-width:460px;margin:auto;display:flex;justify-content:flex-end;padding:calc(12px + env(safe-area-inset-top)) 14px 0}
+.lang{display:flex;background:rgba(18,14,11,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:var(--ink);font:500 13px Jost;width:40px;height:30px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hero{position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(transparent,var(--bg))}
+.intro{padding:0 var(--pad);margin-top:-34px;position:relative;z-index:1}
+.intro .big{font-size:76px}
+.pill{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:7px 12px;border-radius:999px;background:rgba(245,239,230,.1);border:1px solid var(--line);font-size:13px;font-weight:500}
+.pill i{width:8px;height:8px;border-radius:50%;background:#e9704f;box-shadow:0 0 0 0 rgba(233,112,79,.6);animation:pu 1.8s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 8px rgba(233,112,79,0)}100%{box-shadow:0 0 0 0 rgba(233,112,79,0)}}
+.date{margin-top:16px;font-size:19px;font-weight:500}
+.res{margin-top:14px;font-size:17px;color:var(--mut);max-width:30ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:26px var(--pad) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:14px 0 14px 12px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font-weight:700;font-size:15px;line-height:1.25;margin-top:4px}
+</style>
+<div class="top"><div class="lang" role="group" aria-label="Langue"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div></div>
+<header>
+<div class="hero"><img src="/runclub/hero.jpg" width="900" height="918" alt="Coureurs devant MÖKA, logo Run & Connect"></div>
+<div class="intro">
+<p class="pill"><i></i><span data-t="pill">1re édition · places limitées</span></p>
+<h1 class="big">RUN<br>CLUB</h1>
+<p class="date" data-t="date">Samedi 9 janvier · 7h00</p>
+<p class="res" data-t="res">Ta résolution 2027 commence samedi. 5 km, tous niveaux, puis brunch.</p>
+</div>
+<div class="facts">
+<div><span class="lbl" data-t="fT">Course</span><b>45 min</b></div>
+<div><span class="lbl" data-t="fP">Niveau</span><b data-t="vP">Tous niveaux</b></div>
+<div><span class="lbl">Distance</span><b>5 km</b></div>
+</div>
+</header>
+
+<style>
+.habit .h2{font-size:30px}
+.habit p{margin-top:14px;color:var(--mut);font-size:17px}
+.nums{margin-top:26px;display:grid;gap:0}
+.nums div{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.nums strong{font-size:40px}
+.nums span{font-size:16px;line-height:1.35}
+</style>
+<section class="habit wrap">
+<h2 class="h2" data-t="hT">Pas une résolution.<br>Une habitude.</h2>
+<p data-t="hX">Les résolutions tiennent rarement jusqu'en février. Un rendez-vous, si : un samedi matin, un groupe qui t'attend, un brunch à l'arrivée. Pas besoin d'être sportif, il suffit de venir.</p>
+<div class="nums">
+<div><strong class="big">5</strong><span data-t="n1">kilomètres dans Grand Case, à allure confortable</span></div>
+<div><strong class="big">1</strong><span data-t="n2">seul groupe : personne ne court seul</span></div>
+<div><strong class="big">45</strong><span data-t="n3">minutes de course, puis brunch tous ensemble</span></div>
+</div>
+</section>
+
+<style>
+.prog{background:var(--card);padding:40px var(--pad)}
+.route{width:150px;height:46px;margin:0 auto 26px;display:block}
+.step{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0 18px;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0;padding-bottom:0}
+.step h3{font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+.step time{font-weight:700;font-size:16px;text-transform:uppercase}
+.step p{grid-column:1/-1;color:var(--mut);font-size:15px;line-height:1.4}
+</style>
+<section class="prog">
+<svg class="route" viewBox="0 0 150 46" fill="none" stroke="#f5efe6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 41c8-4 16-8 26-10 6-1 8-2 10-7l3-6c3 1 5 0 7-3 2-3 5-4 7-1 3 4 6 8 10 10 9 3 20 1 32-3 12-4 25-10 37-13 4-1 6 1 4 3-6 5-18 9-30 13-13 4-26 8-40 9"/></svg>
+<h2 class="h2" data-t="pT" style="margin-bottom:6px">Le programme</h2>
+<div id="steps"></div>
+</section>
+
+<style>
+.inc .tee{background:#fff;border-radius:20px;overflow:hidden}
+.inc ul{list-style:none;padding:0;margin-top:22px}
+.inc li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.4}
+.inc li svg{margin-top:2px}
+.price{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.price .big{font-size:56px}
+.price span{color:var(--mut);font-size:14px;text-align:right;line-height:1.35}
+.price s{display:block;font-size:20px;color:var(--mut);font-weight:500;margin-bottom:2px}
+.eb{display:inline-block;margin-top:22px;padding:6px 12px;border-radius:999px;background:#e9704f;color:#fff;font-size:13px;font-weight:700}
+.eb[hidden]{display:none}
+.go{margin-top:22px;padding:22px;border-radius:20px;background:var(--ink);color:var(--bg)}
+.go h3{font-size:20px;font-weight:700;text-transform:uppercase;line-height:1.15}
+.go p{margin-top:8px;font-size:15px;line-height:1.4;opacity:.75}
+.go .cta{width:100%;margin-top:16px;background:var(--bg);color:var(--ink)}
+</style>
+<section class="inc wrap" id="reserver">
+<h2 class="h2" data-t="iT" style="margin-bottom:18px">Tout est inclus</h2>
+<div class="tee"><img src="/runclub/tee.jpg" width="785" height="575" alt="T-shirt noir Run Club 1st Edition"></div>
+<ul id="inc"></ul>
+<p class="eb" id="eb" data-t="eb">Early bird jusqu'au 4 janvier</p>
+<div class="price"><div><s id="old">35 €</s><strong class="big" id="pr">29 €</strong></div><span data-t="per">par personne<br>tout compris</span></div>
+<div class="go"><h3 data-t="gT">Places limitées</h3><p data-t="gX">Pour garder un seul groupe et un vrai brunch à l'arrivée, le nombre de places de cette première édition est limité. Premiers inscrits, premiers servis.</p><a class="cta buy" href="#reserver" data-t="gC">Je réserve ma place</a></div>
+</section>
+
+<style>
+.band{position:relative;margin-top:8px}
+.band p{position:absolute;left:var(--pad);right:var(--pad);bottom:20px;font-weight:700;text-transform:uppercase;font-size:20px;line-height:1.15;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.6))}
+.band p{z-index:1}
+</style>
+<div class="band"><img src="/runclub/connect.jpg" width="1185" height="420" alt="Deux coureurs assis sur les marches de MÖKA"><p>First we run.<br>Then we connect.</p></div>
+
+<style>
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;font-weight:500;font-size:16px;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;font-weight:400;color:var(--mut);flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--mut);padding-bottom:16px;font-size:15px}
+footer{padding:8px var(--pad) 28px;color:var(--mut);font-size:13px;display:flex;justify-content:space-between;gap:10px}
+</style>
+<section class="faq wrap">
+<h2 class="h2" data-t="qT" style="margin-bottom:14px">Questions</h2>
+<div id="faq"></div>
+</section>
+<footer><span>MÖKA × GO SPORT</span><span>Grand Case, Saint-Martin</span></footer>
+
+<style>
+.bar{position:fixed;z-index:5;left:0;right:0;bottom:0;max-width:460px;margin:auto;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(18,14,11,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;align-items:center;gap:14px}
+.bar .t{flex:1;line-height:1.25}
+.bar .t b{display:block;font-size:15px;font-weight:700}
+.bar .t span{font-size:13px;color:var(--mut)}
+.cta{flex:none;display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);font:700 16px Jost;text-decoration:none;border:0;cursor:pointer}
+.cta:focus-visible,.lang button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.toast{position:fixed;z-index:6;left:50%;bottom:calc(86px + env(safe-area-inset-bottom));transform:translate(-50%,10px);opacity:0;background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;padding:10px 16px;border-radius:12px;transition:.25s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="bar"><div class="t"><b data-t="bT">Run + brunch + t-shirt</b><span data-t="bS">Sam. 9 janv. · Places limitées</span></div><a class="cta buy" id="cta" href="#reserver">Réserver · 29 €</a></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+// ▼ Colle ici ton lien de paiement Stripe
+// Early bird : lien à 29 € jusqu'au 4 janvier inclus
+const STRIPE_EARLY = "https://buy.stripe.com/6oU4gs4JRanT5Vf2rb6kg00";
+// ▼ Colle ici le lien Stripe à 35 € (utilisé à partir du 5 janvier)
+const STRIPE_REGULAR = "https://buy.stripe.com/aFabIU0tB67DfvPfdX6kg01";
+const now=new Date(), EARLY=now<new Date(2027,0,5);
+const STRIPE_LINK = EARLY ? STRIPE_EARLY : (STRIPE_REGULAR || STRIPE_EARLY);
+const PRICE = EARLY ? 29 : 35;
+
+const T={
+fr:{date:"Samedi 9 janvier · 7h00",res:"Ta résolution 2027 commence samedi. 5 km, tous niveaux, puis brunch.",fT:"Course",fP:"Niveau",vP:"Tous niveaux",hT:"Pas une résolution.<br>Une habitude.",hX:"Les résolutions tiennent rarement jusqu'en février. Un rendez-vous, si : un samedi matin, un groupe qui t'attend, un brunch à l'arrivée. Pas besoin d'être sportif, il suffit de venir.",n1:"kilomètres dans Grand Case, à allure confortable",n2:"seul groupe : personne ne court seul",n3:"minutes de course, puis brunch tous ensemble",pT:"Le programme",iT:"Tout est inclus",per:"par personne<br>tout compris",qT:"Questions",bT:"Run + brunch + t-shirt",bS:"Sam. 9 janv. · Places limitées",pill:"1re édition · places limitées",gT:"Places limitées",gX:"Pour garder un seul groupe et un vrai brunch à l'arrivée, le nombre de places de cette première édition est limité. Premiers inscrits, premiers servis.",gC:"Je réserve ma place",eb:"Early bird jusqu'au 4 janvier",soon:"Réservations ouvertes très bientôt"},
+en:{date:"Saturday, January 9 · 7:00 AM",res:"Your 2027 resolution starts Saturday. 5 km, all levels, then brunch.",fT:"Run",fP:"Pace",vP:"All levels",hT:"Not a resolution.<br>A habit.",hX:"Resolutions rarely make it to February. A ritual does: a Saturday morning, a crew waiting for you, brunch at the finish. You don't need to be a runner, you just need to show up.",n1:"kilometres through Grand Case, at an easy pace",n2:"single group: nobody runs alone",n3:"minutes of running, then brunch together",pT:"The program",iT:"Everything included",per:"per person<br>all inclusive",qT:"Questions",bT:"Run + brunch + T-shirt",bS:"Sat. Jan 9 · Limited spots",pill:"1st edition · limited spots",gT:"Limited spots",gX:"To keep one group and a proper brunch at the finish, spots for this first edition are limited. First come, first served.",gC:"Save my spot",eb:"Early bird until January 4",soon:"Booking opens very soon"}};
+const S={fr:[["Meet & greet","7h00 – 7h20","Rendez-vous chez MÖKA, récupère ton t-shirt Run Club et rencontre le groupe."],["Warm up","7h20 – 7h35","Échauffement en groupe pour que tout le monde soit prêt."],["Let's run","7h35 – 8h20","5 km dans les rues de Grand Case, en un seul groupe, à allure confortable (40 à 45 min). On revient tous ensemble chez MÖKA."],["Cool down","8h20 – 8h35","Étirements en groupe chez MÖKA, le temps de reprendre son souffle."],["Refuel & connect","8h35 → late","Jus frais, healthy bites et classiques du brunch. Pas d'heure de fin : on reste tant qu'on a envie de discuter."]],
+en:[["Meet & greet","7:00 – 7:20 AM","Meet us at MÖKA, grab your Run Club T-shirt and get to know the crew."],["Warm up","7:20 – 7:35 AM","A group warm-up to get everyone ready for the run."],["Let's run","7:35 – 8:20 AM","5 km through Grand Case as one group, at an easy pace (40 to 45 min). We all head back to MÖKA together."],["Cool down","8:20 – 8:35 AM","Group stretching at MÖKA while everyone catches their breath."],["Refuel & connect","8:35 AM → late","Fresh juices, healthy bites and brunch favorites. No end time: stay as long as you like."]]};
+const I={fr:["La course de 5 km encadrée, échauffement et étirements","Le t-shirt Run Club 1st Edition, taille au choix","Le brunch MÖKA : jus frais, healthy bites, classiques du brunch"],en:["The guided 5 km run, warm-up and stretching","The Run Club 1st Edition T-shirt, your size","The MÖKA brunch: fresh juices, healthy bites, brunch favorites"]};
+const Q={fr:[["Je ne cours jamais, je peux venir ?","Oui. Un seul groupe, une allure confortable, personne n'est laissé derrière. Tu peux marcher par moments."],["Qu'est-ce que j'apporte ?","Des baskets et une gourde. Ton t-shirt t'attend sur place."],["Où est le départ ?","Chez MÖKA, sur le boulevard de Grand Case. Départ et arrivée au même endroit."],["Et si je ne peux plus venir ?","Préviens-nous 48 h avant sur Instagram ou WhatsApp, on décale ta place."],["Je suis apte à courir ?","En réservant, tu confirmes être en état de courir 5 km à allure modérée."]],
+en:[["I never run, can I join?","Yes. One group, an easy pace, nobody gets left behind. You can walk at times."],["What should I bring?","Running shoes and a water bottle. Your T-shirt is waiting for you."],["Where do we start?","At MÖKA, on the Grand Case boulevard. Start and finish at the same place."],["What if I can't make it?","Let us know 48 h before on Instagram or WhatsApp and we'll move your spot."],["Am I fit to run?","By booking, you confirm you're able to run 5 km at an easy pace."]]};
+const tick='<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#f5efe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke-opacity=".35"/><path d="M6 10.3l2.7 2.7L14 7.5"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const toast=$('toast');let lang='fr',tm;
+document.querySelectorAll('.buy').forEach(cta=>{if(STRIPE_LINK){cta.href=STRIPE_LINK;cta.target='_blank';cta.rel='noopener'}
+else cta.addEventListener('click',e=>{e.preventDefault();toast.textContent=T[lang].soon;toast.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove('on'),2200)})});
+function set(l){
+ lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-t]').forEach(e=>{const v=T[l][e.dataset.t];if(v!==undefined)e.innerHTML=v});
+ $('steps').innerHTML=S[l].map(s=>`<div class="step"><h3>${esc(s[0])}</h3><time>${esc(s[1])}</time><p>${esc(s[2])}</p></div>`).join('');
+ $('inc').innerHTML=I[l].map(x=>`<li>${tick}<span>${esc(x)}</span></li>`).join('');
+ $('faq').innerHTML=Q[l].map(q=>`<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join('');
+ $('cta').textContent=(l==='fr'?'Réserver · '+PRICE+' €':'Book · €'+PRICE);$('pr').textContent=l==='fr'?PRICE+' €':'€'+PRICE;$('old').textContent=l==='fr'?'35 €':'€35';$('old').hidden=!EARLY;$('eb').hidden=!EARLY;
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ try{localStorage.setItem('moka-run-lang',l)}catch(e){}
+}
+document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('button');if(b)set(b.dataset.l)});
+let l='fr';try{l=localStorage.getItem('moka-run-lang')||((navigator.language||'').startsWith('fr')?'fr':'en')}catch(e){}
+set(T[l]?l:'fr');
+}
+</script>
+</body></html>
